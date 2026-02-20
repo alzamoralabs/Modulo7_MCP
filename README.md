@@ -1,6 +1,6 @@
 # 🔌 Módulo 7: Model Context Protocol (MCP)
 
-> **Sesión 16** — Curso de Inteligencia Artificial Aplicada  
+> **Sesión 13** — Curso de Desarrollo de Agentes de IA Generativa
 > Tutorial práctico para aprender a crear y conectar servidores MCP con modelos de lenguaje.
 
 ---
