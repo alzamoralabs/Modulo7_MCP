@@ -1,0 +1,20 @@
+## Tabla de MCP Servers Populares
+
+| MCP Server | Categoría | Descripción | Dominio de Negocio |
+|---|---|---|---|
+| GitHub MCP | Desarrollo y código | Gestión de repos, PRs, issues y branches | Software / DevOps |
+| Filesystem MCP | Desarrollo y código | Acceso controlado a archivos locales para leer, crear y editar | Software / Productividad |
+| Docker MCP | Desarrollo y código | Construir y gestionar contenedores desde el asistente | Software / DevOps |
+| Context7 | Desarrollo y código | Documentación actualizada de librerías directamente en el IDE | Software / Educación técnica |
+| Notion MCP | Productividad | Leer y editar páginas y bases de datos de Notion | Gestión del conocimiento |
+| GSuite MCP | Productividad | Acceso a Gmail y Google Calendar | Comunicación / Colaboración |
+| Slack MCP | Productividad | Interacción con workspaces de Slack | Comunicación empresarial |
+| Zapier MCP | Productividad | Conecta miles de apps a través de automatizaciones | Automatización de procesos |
+| Supabase MCP | Bases de datos y cloud | Base de datos, auth y edge functions | Software / SaaS |
+| AWS MCP | Bases de datos y cloud | Gestión de EC2, S3, IAM, CloudWatch y más | Infraestructura cloud |
+| Azure MCP | Bases de datos y cloud | Más de 40 servicios de Microsoft Azure | Infraestructura cloud |
+| Cloudflare MCP | Bases de datos y cloud | Workers, KV, R2, DNS y reglas de seguridad | Infraestructura / Seguridad |
+| Puppeteer MCP | Web y automatización | Automatización de navegador, scraping y formularios | Marketing / Datos / QA |
+| Brave Search MCP | Web y automatización | Búsqueda web en tiempo real | Investigación / Datos |
+| Figma MCP | Diseño y contenido | Interacción con diseños de Figma | Diseño / UX |
+| Blender MCP | Diseño y contenido | Modelado 3D desde el asistente | Diseño / Entretenimiento |
